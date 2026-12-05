@@ -1,7 +1,8 @@
 streamlit
+plotly
+pyplot
 numpy
 pandas
 matplotlib.pyplot
 seaborn
 matplotlib
-plotly
