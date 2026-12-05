@@ -61,7 +61,7 @@ div[data-testid="stMetricValue"] {
 @st.cache_data
 def load_data():
 
-    df = pd.read_csv("../DataSets/Global_Fleet.csv")
+    df = pd.read_csv("Global_Fleet.csv")
 
     df = df.drop(
         columns=["Unnamed: 0"],
